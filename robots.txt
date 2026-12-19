@@ -1,0 +1,3 @@
+# Demo: indicizzazione disattivata finché il progetto non è approvato
+User-agent: *
+Disallow: /

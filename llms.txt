@@ -1,0 +1,50 @@
+# Inno-Hit Shop (demo)
+
+> Shop ufficiale Inno-Hit per l'Italia: Smart TV webOS, Tizen e OLED da 32 a 65 pollici, soundbar, auricolari e cavi. Venduto e spedito da Inno-Hit, garanzia ufficiale, spedizione gratuita dei TV, reso in 30 giorni.
+
+## Categorie
+- [TV](https://jsan69.github.io/innohit-shop-demo/tv/)
+- [Audio](https://jsan69.github.io/innohit-shop-demo/audio/)
+- [Accessori](https://jsan69.github.io/innohit-shop-demo/accessori/)
+
+## Prodotti
+- [Smart TV 32″ HD webOS](https://jsan69.github.io/innohit-shop-demo/prodotto/tv-32-webos-hd/): Smart TV LED da 32 pollici con risoluzione HD e sistema webOS: Netflix, Prime Video, YouTube e Content Store preinstallati, browser integrato e menu in 37 lingue. Ideale a circa 1,6 m dal divano. Prezzo 179,90 €.
+- [Smart TV 43″ Full HD webOS](https://jsan69.github.io/innohit-shop-demo/prodotto/tv-43-webos-full-hd/): Smart TV LED da 43 pollici con risoluzione Full HD e sistema webOS: Netflix, Prime Video, YouTube e Content Store preinstallati, browser integrato e menu in 37 lingue. Ideale a circa 2,2 m dal divano. Prezzo 259,90 €.
+- [Smart TV 50″ 4K UHD webOS](https://jsan69.github.io/innohit-shop-demo/prodotto/tv-50-webos-4k-uhd/): Smart TV LED da 50 pollici con risoluzione 4K UHD e sistema webOS: Netflix, Prime Video, YouTube e Content Store preinstallati, browser integrato e menu in 65 lingue. Ideale a circa 1,5 m dal divano. Prezzo 339,90 €.
+- [Smart TV 55″ 4K UHD webOS](https://jsan69.github.io/innohit-shop-demo/prodotto/tv-55-webos-4k-uhd/): Smart TV LED da 55 pollici con risoluzione 4K UHD e sistema webOS: Netflix, Prime Video, YouTube e Content Store preinstallati, browser integrato e menu in 65 lingue. Ideale a circa 1,7 m dal divano. Prezzo 399,90 €.
+- [Smart TV 65″ 4K UHD webOS](https://jsan69.github.io/innohit-shop-demo/prodotto/tv-65-webos-4k-uhd/): Smart TV LED da 65 pollici con risoluzione 4K UHD e sistema webOS: Netflix, Prime Video, YouTube e Content Store preinstallati, browser integrato e menu in 65 lingue. Ideale a circa 2,0 m dal divano. Prezzo 549,90 €.
+- [Smart TV 43″ Full HD Tizen](https://jsan69.github.io/innohit-shop-demo/prodotto/tv-43-tizen-full-hd/): Smart TV da 43 pollici Full HD con sistema Tizen: YouTube, Netflix, Disney+, Prime Video e Rakuten TV. Ideale a circa 2,2 m dal divano. Prezzo 249,90 €.
+- [Smart TV 50″ 4K UHD Tizen](https://jsan69.github.io/innohit-shop-demo/prodotto/tv-50-tizen-4k-uhd/): Smart TV da 50 pollici 4K UHD con sistema Tizen: YouTube, Netflix, Disney+, Prime Video e Rakuten TV. HDR10, cornice ultrasottile e Magic Remote con assistente vocale Bixby. Ideale a circa 1,5 m dal divano. Prezzo 349,90 €.
+- [Smart TV 55″ 4K UHD Tizen](https://jsan69.github.io/innohit-shop-demo/prodotto/tv-55-tizen-4k-uhd/): Smart TV da 55 pollici 4K UHD con sistema Tizen: YouTube, Netflix, Disney+, Prime Video e Rakuten TV. HDR10, cornice ultrasottile e Magic Remote con assistente vocale Bixby. Ideale a circa 1,7 m dal divano. Prezzo 419,90 €.
+- [Smart TV 65″ 4K UHD Tizen](https://jsan69.github.io/innohit-shop-demo/prodotto/tv-65-tizen-4k-uhd/): Smart TV da 65 pollici 4K UHD con sistema Tizen: YouTube, Netflix, Disney+, Prime Video e Rakuten TV. HDR10, cornice ultrasottile e Magic Remote con assistente vocale Bixby. Ideale a circa 2,0 m dal divano. Prezzo 579,90 €.
+- [TV OLED Floating 65″](https://jsan69.github.io/innohit-shop-demo/prodotto/tv-65-oled-floating/): TV OLED da 65 pollici con 8,29 milioni di pixel autoilluminanti, contrasto 1.000.000:1, picco di 1000 nit e 98,5% della gamma DCI-P3. Dolby Vision e Dolby Atmos, 120 Hz MEMC e HDMI 2.1 per console di ultima generazione. Prezzo 1.499,00 €.
+- [Soundbar Bluetooth IHSB43W](https://jsan69.github.io/innohit-shop-demo/prodotto/soundbar-ihsb43w/): Soundbar Bluetooth 5.0 da 2 x 5 W con batteria da 1200 mAh e 6-8 ore di riproduzione. Ingressi AUX, USB e microSD, orologio integrato. Lunga 40 cm, si abbina ai TV da 32″ a 43″. Prezzo 49,90 €.
+- [Auricolari wireless TWS03](https://jsan69.github.io/innohit-shop-demo/prodotto/auricolari-tws03/): Auricolari true wireless Bluetooth con custodia di ricarica tascabile, disponibili in nero e bianco. Prezzo 29,90 €.
+- [Auricolari wireless TWS05A](https://jsan69.github.io/innohit-shop-demo/prodotto/auricolari-tws05a/): Auricolari true wireless Bluetooth con custodia di ricarica compatta. Prezzo 34,90 €.
+- [Cavo HDMI 8K 1 m](https://jsan69.github.io/innohit-shop-demo/prodotto/cavo-hdmi-8k-1m/): Cavo HDMI da 1 m, modello IH-HD2110. Fino a 8K Ultra HD 60 Hz e 3D, Conduttori in rame, Schermatura multistrato, Contatti placcati oro. Adatto a console di nuova generazione. Prezzo 14,90 €.
+- [Cavo HDMI 1,5 m](https://jsan69.github.io/innohit-shop-demo/prodotto/cavo-hdmi-1-5m/): Cavo HDMI da 1,5 m, modello IH-HDMI15DB. Fino a 4K Ultra HD 60 Hz e 3D, Conduttori in rame, Schermatura multistrato, Contatti placcati oro. Prezzo 8,90 €.
+- [Cavo HDMI 1,8 m](https://jsan69.github.io/innohit-shop-demo/prodotto/cavo-hdmi-1-8m/): Cavo HDMI da 1,8 m, modello IH-HDMI18L. Fino a 4K Ultra HD 60 Hz e 3D, Conduttori in rame, Schermatura multistrato, Contatti placcati oro. Prezzo 9,90 €.
+- [Cavo HDMI 1,8 m connettore 90°](https://jsan69.github.io/innohit-shop-demo/prodotto/cavo-hdmi-1-8m-90/): Cavo HDMI da 1,8 m, modello IH-HD9010. Fino a 4K Ultra HD 60 Hz e 3D, Conduttori in rame, Schermatura multistrato, Contatti placcati oro, Connettore angolato a 90°. Il connettore a 90° è pensato per TV a parete. Prezzo 11,90 €.
+- [Cavo HDMI piatto 2 m](https://jsan69.github.io/innohit-shop-demo/prodotto/cavo-hdmi-piatto-2m/): Cavo HDMI piatto da 2 m, modello IH-HDMIF. Fino a 4K Ultra HD 60 Hz e 3D, Conduttori in rame, Schermatura multistrato, Contatti placcati oro. Prezzo 10,90 €.
+- [Cavo HDMI 3 m](https://jsan69.github.io/innohit-shop-demo/prodotto/cavo-hdmi-3m/): Cavo HDMI da 3 m, modello IH-HDMI30L. Fino a 4K Ultra HD 60 Hz e 3D, Conduttori in rame, Schermatura multistrato, Contatti placcati oro. Prezzo 12,90 €.
+- [Cavo HDMI 8K 3 m](https://jsan69.github.io/innohit-shop-demo/prodotto/cavo-hdmi-8k-3m/): Cavo HDMI da 3 m, modello IH-HD2130. Fino a 8K Ultra HD 60 Hz e 3D, Conduttori in rame, Schermatura multistrato, Contatti placcati oro. Prezzo 19,90 €.
+- [Cavo HDMI 5 m](https://jsan69.github.io/innohit-shop-demo/prodotto/cavo-hdmi-5m/): Cavo HDMI da 5 m, modello IH-HDMI50L. Fino a 4K Ultra HD 60 Hz e 3D, Conduttori in rame, Schermatura multistrato, Contatti placcati oro. Prezzo 16,90 €.
+- [Cavo antenna TV 1,5 m](https://jsan69.github.io/innohit-shop-demo/prodotto/cavo-antenna-1-5m/): Cavo antenna TV e satellite da 1,5 m, modello IH-E84622. Rame e acciaio, Impedenza 75 Ohm, Contatti in nichel. Prezzo 6,90 €.
+- [Cavo antenna TV 2,5 m](https://jsan69.github.io/innohit-shop-demo/prodotto/cavo-antenna-2-5m-e84623/): Cavo antenna TV e satellite da 2,5 m, modello IH-E84623. Rame e acciaio, Impedenza 75 Ohm, Contatti in nichel. Prezzo 7,90 €.
+- [Cavo antenna TV 2,5 m angolare](https://jsan69.github.io/innohit-shop-demo/prodotto/cavo-antenna-2-5m-e90250/): Cavo antenna TV e satellite da 2,5 m, modello IH-E90250. Rame e acciaio, Impedenza 75 Ohm, Contatti in nichel, Prese angolari a 90°, Adattatore M/M incluso. Prezzo 8,90 €.
+- [Cavo antenna TV 2,5 m con adattatore](https://jsan69.github.io/innohit-shop-demo/prodotto/cavo-antenna-2-5m-lp1112/): Cavo antenna TV e satellite da 2,5 m, modello IH-LP1112. Rame e acciaio, Impedenza 75 Ohm, Contatti in nichel, Adattatore M/M incluso. Prezzo 8,50 €.
+- [Cavo antenna TV 2,5 m angolare plus](https://jsan69.github.io/innohit-shop-demo/prodotto/cavo-antenna-2-5m-e10001/): Cavo antenna TV e satellite da 2,5 m, modello IH-E10001. Rame e acciaio, Impedenza 75 Ohm, Contatti in nichel, Prese angolari a 90°, Adattatore M/M incluso. Prezzo 8,90 €.
+- [Cavo antenna TV 3,5 m](https://jsan69.github.io/innohit-shop-demo/prodotto/cavo-antenna-3-5m/): Cavo antenna TV e satellite da 3,5 m, modello IH-E84616. Rame e acciaio, Impedenza 75 Ohm, Contatti in nichel, Prese angolari a 90°, Adattatore M/M incluso. Prezzo 9,90 €.
+- [Cavo antenna TV 5 m](https://jsan69.github.io/innohit-shop-demo/prodotto/cavo-antenna-5m/): Cavo antenna TV e satellite da 5 m, modello IH-E84612. Rame e acciaio, Impedenza 75 Ohm, Contatti in nichel, Prese angolari a 90°, Adattatore M/M incluso. Prezzo 11,90 €.
+- [Cavo AUX jack 3,5 mm 2 m](https://jsan69.github.io/innohit-shop-demo/prodotto/cavo-aux-2m/): Cavo audio AUX da 2 m, modello IH-3520. Conduttori in rame, Connessione jack/jack, Contatti in nichel. Prezzo 6,90 €.
+- [Cavo ottico Toslink 1 m](https://jsan69.github.io/innohit-shop-demo/prodotto/cavo-toslink-1m/): Cavo audio digitale Toslink da 1 m, modello IH-6020. Fibra ottica, Guaina in PVC, Contatti placcati oro. Collega il TV a soundbar e impianti audio. Prezzo 8,90 €.
+
+## Dati
+- [Feed catalogo JSON](https://jsan69.github.io/innohit-shop-demo/catalogo.json)
+
+## Domande frequenti
+- Qual è la differenza tra i TV webOS e i TV Tizen Inno-Hit? Sono due sistemi operativi smart. I TV webOS hanno Netflix, Prime Video e YouTube già sul launcher e, sui 32″ e 43″, il controllo vocale ThinQ AI. I TV Tizen includono anche Disney+ e Rakuten TV e, nei modelli 4K, il Magic Remote con assistente vocale Bixby. Su entrambi trovi le app principali: scegli quello che ti è più familiare.
+- Che TV scegliere in base alla distanza dal divano? Con un TV 4K conta circa 1,2 volte la diagonale: 50″ da 1,5 m, 55″ da 1,7 m, 65″ da 2 m. Per Full HD e HD meglio stare un po' più lontani, circa 2 volte la diagonale: 32″ da 1,6 m, 43″ da 2,2 m.
+- Quale cavo HDMI serve per una console di nuova generazione? Per giocare a 4K 120 Hz o 8K scegli il cavo HDMI 8K Inno-Hit (IH-HD2110 da 1 m o IH-HD2130 da 3 m). Per decoder, lettori e PC a 4K 60 Hz basta un cavo HDMI 4K.
+- Come funziona l'assistenza? Ogni TV acquistato sullo shop ha la garanzia ufficiale Inno-Hit. Se serve una riparazione, apri la richiesta online: ritiriamo il TV a domicilio e te lo riconsegniamo riparato.
+- Quanto costa la spedizione? La spedizione dei TV è gratuita con consegna al piano. Gli accessori sono gratis sopra i 29 €. Hai 30 giorni per il reso.

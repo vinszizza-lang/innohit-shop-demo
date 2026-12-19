@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Come è costruito questo demo | Inno-Hit</title>
+<meta name="description" content="Come lo shop è pensato per Google, ChatGPT, Perplexity e gli altri motori di ricerca AI.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="canonical" href="https://jsan69.github.io/innohit-shop-demo/come-funziona/">
+<meta property="og:title" content="Come è costruito questo demo | Inno-Hit">
+<meta property="og:description" content="Come lo shop è pensato per Google, ChatGPT, Perplexity e gli altri motori di ricerca AI.">
+<meta property="og:type" content="website">
+<link rel="icon" href="../img/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,300..900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../css/site.css">
+
+
+</head>
+<body data-rel="../">
+<a class="skip" href="#main">Vai al contenuto</a>
+<div class="demo-bar">Demo di concept per Inno-Hit. Prezzi indicativi, nessun ordine reale. <a href="../come-funziona/">Come è costruito</a></div>
+<header class="site-head">
+  <div class="wrap head-row">
+    <a class="logo" href="../index.html" aria-label="Inno-Hit, home"><img src="../img/innohit-logo-black.png" alt="Inno-Hit" width="160" height="20"></a>
+    <nav class="main-nav" aria-label="Categorie">
+      <a href="../tv/">TV</a><a href="../audio/">Audio</a><a href="../accessori/">Accessori</a><a href="../index.html#assistenza">Assistenza</a>
+    </nav>
+    <form class="search" role="search" action="../cerca/" data-search>
+      <label class="sr" for="q">Cerca</label>
+      <svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg>
+      <input id="q" name="q" type="search" autocomplete="off" placeholder="Cerca o chiedi: “TV 55 pollici sotto 450 €”">
+      <div class="search-pop" hidden></div>
+    </form>
+    <button class="cart-btn" type="button" data-open-cart aria-label="Apri il carrello">
+      <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 4h2l2.4 11.2a2 2 0 0 0 2 1.6h7.7a2 2 0 0 0 2-1.5L21 8H6.2"/><circle cx="10" cy="20.5" r="1.2"/><circle cx="17" cy="20.5" r="1.2"/></svg>
+      <span>Carrello</span><b class="cart-count" data-cart-count>0</b>
+    </button>
+  </div>
+</header>
+<main id="main">
+
+<section class="cat-hero"><div class="wrap"><nav class="crumbs" aria-label="Percorso"><a href="../index.html">Home</a><span aria-hidden="true">/</span><span>Come è costruito</span></nav>
+<h1>Uno shop che le AI sanno leggere</h1>
+<p class="lead">Sempre più acquisti partono da una domanda a ChatGPT, Gemini, Perplexity o Google AI Overview. Queste risposte citano le fonti più chiare e strutturate. Lo shop ufficiale deve essere quella fonte.</p></div></section>
+<section class="section prose"><div class="wrap prose-grid">
+<div>
+<h2>Cosa c'è già in questa demo</h2>
+<ol class="steps">
+<li><b>Risposta in apertura.</b> Ogni scheda prodotto apre con due frasi che rispondono a “cos'è e per chi è”: è il testo che un assistente AI cita.</li>
+<li><b>Dati strutturati schema.org.</b> Product, Offer, prezzo, disponibilità, spedizione, reso, EAN e codice modello in JSON-LD su ogni pagina, più FAQPage e BreadcrumbList.</li>
+<li><b>Domande frequenti vere.</b> Distanza di visione, app incluse, cavo giusto per la console: le domande che le persone fanno davvero agli assistenti.</li>
+<li><b>llms.txt e feed JSON.</b> Un indice leggibile dalle AI e un feed unico del catalogo, lo stesso che alimenta Amazon, MediaWorld ed ePrice.</li>
+<li><b>Pagine statiche e veloci.</b> Ogni prodotto ha il suo URL con HTML completo, senza dipendere da JavaScript per essere letto.</li>
+<li><b>Ricerca in linguaggio naturale.</b> “TV 55 pollici sotto 450 €” o “cavo per PS5” trovano il prodotto giusto.</li>
+</ol>
+</div>
+<div class="note">
+<h2>Nota sulla demo</h2>
+<p>È un prototipo solo front-end: carrello e pagamento sono simulati e nessun ordine viene inviato. I prezzi sono indicativi. Testi tecnici e immagini vengono da innohit.eu.</p>
+<p>Le pagine sono escluse dall'indicizzazione (noindex) finché il progetto non è approvato.</p>
+<p><a href="../llms.txt">Apri llms.txt</a><br><a href="../catalogo.json">Apri il feed catalogo</a></p>
+</div>
+</div></section>
+</main>
+<section class="channels">
+  <div class="wrap channels-row">
+    <p>Inno-Hit è anche su</p>
+    <ul>
+      <li>Amazon</li><li>MediaWorld</li><li>ePrice</li><li>eBay</li><li>Leroy Merlin</li>
+    </ul>
+    <p class="muted">Stessi prezzi, stessa garanzia, un unico servizio clienti.</p>
+  </div>
+</section>
+<footer class="site-foot">
+  <div class="wrap foot-grid">
+    <div>
+      <img src="../img/innohit-logo-white.png" alt="Inno-Hit" width="140" height="17">
+      <p>Smart TV, audio e accessori. Venduti e spediti da Inno-Hit.</p>
+    </div>
+    <nav aria-label="Negozio"><h2>Negozio</h2><a href="../tv/">TV</a><a href="../audio/">Audio</a><a href="../accessori/">Accessori</a><a href="../carrello/">Carrello</a></nav>
+    <nav aria-label="Aiuto"><h2>Aiuto</h2><a href="../index.html#assistenza">Assistenza e ritiro</a><a href="../index.html#faq">Domande frequenti</a><a href="https://innohit.eu/assistenza/">Registra il prodotto</a></nav>
+    <nav aria-label="Per i motori di ricerca AI"><h2>Dati aperti</h2><a href="../llms.txt">llms.txt</a><a href="../catalogo.json">Feed catalogo JSON</a><a href="../sitemap.xml">Sitemap</a><a href="../come-funziona/">Come è costruito</a></nav>
+  </div>
+  <div class="wrap foot-legal">Demo non ufficiale realizzata a scopo di presentazione. Immagini e schede tecniche da innohit.eu.</div>
+</footer>
+<div class="drawer-scrim" data-close-cart hidden></div>
+<aside class="drawer" aria-label="Carrello" aria-hidden="true" tabindex="-1">
+  <div class="drawer-head"><h2>Il tuo carrello</h2><button type="button" class="icon-btn" data-close-cart aria-label="Chiudi il carrello">✕</button></div>
+  <div class="drawer-body" data-cart-lines></div>
+  <div class="drawer-foot" data-cart-foot></div>
+</aside>
+<div class="toast" role="status" aria-live="polite"></div>
+<script src="../js/catalog.js"></script>
+<script src="../js/app.js"></script>
+</body>
+</html>
