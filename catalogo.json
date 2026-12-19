@@ -87,10 +87,6 @@
     {
      "model": "IH50UWB",
      "gtin": "8682442106278"
-    },
-    {
-     "model": "IH50UWB4",
-     "gtin": "8682442107992"
     }
    ],
    "link": "https://vinszizza-lang.github.io/innohit-shop-demo/prodotto/tv-50-webos-4k-uhd/",
@@ -127,10 +123,6 @@
     {
      "model": "IH55UWB",
      "gtin": "8682442106285"
-    },
-    {
-     "model": "IH55UWB4",
-     "gtin": "8682442108005"
     }
    ],
    "link": "https://vinszizza-lang.github.io/innohit-shop-demo/prodotto/tv-55-webos-4k-uhd/",
@@ -167,10 +159,6 @@
     {
      "model": "IH65UWB",
      "gtin": "8682442106292"
-    },
-    {
-     "model": "IH65UWB4",
-     "gtin": "8682442108012"
     }
    ],
    "link": "https://vinszizza-lang.github.io/innohit-shop-demo/prodotto/tv-65-webos-4k-uhd/",
