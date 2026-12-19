@@ -12,11 +12,16 @@
    "price": 179.9,
    "currency": "EUR",
    "availability": "in_stock",
+   "energy_class": null,
+   "variants": [
+    {
+     "model": "IH32WB2K",
+     "gtin": "7640168610760"
+    }
+   ],
    "link": "https://vinszizza-lang.github.io/innohit-shop-demo/prodotto/tv-32-webos-hd/",
    "image": "https://vinszizza-lang.github.io/innohit-shop-demo/img/tv-webos-32-2k-hd-smart-led-1-innohit.webp",
    "attributes": {
-    "Codice": "IH32WB2K",
-    "EAN": "7640168610760",
     "Diagonale": "32″ (81 cm)",
     "Pannello": "LED",
     "Risoluzione": "1366 x 768 (HD)",
@@ -41,11 +46,16 @@
    "price": 259.9,
    "currency": "EUR",
    "availability": "in_stock",
+   "energy_class": "F",
+   "variants": [
+    {
+     "model": "IH43FWB",
+     "gtin": "8682442106339"
+    }
+   ],
    "link": "https://vinszizza-lang.github.io/innohit-shop-demo/prodotto/tv-43-webos-full-hd/",
    "image": "https://vinszizza-lang.github.io/innohit-shop-demo/img/tv-webos-43-fhd-smart-led-1-innohit.webp",
    "attributes": {
-    "Codice": "IH43FWB",
-    "EAN": "8682442106339",
     "Diagonale": "43″ (109 cm)",
     "Pannello": "LED",
     "Risoluzione": "1920 x 1080 (Full HD)",
@@ -57,7 +67,9 @@
     "Memoria": "1 GB RAM, 8 GB ROM",
     "App": "Netflix, Prime Video, YouTube e Content Store preinstallati",
     "Lingue menu": "37 lingue OSD",
-    "Controllo vocale": "ThinQ AI"
+    "Controllo vocale": "ThinQ AI",
+    "Classe energetica": "F (scala A-G)",
+    "Consumo SDR": "47 kWh/1000 h"
    }
   },
   {
@@ -70,11 +82,20 @@
    "price": 339.9,
    "currency": "EUR",
    "availability": "in_stock",
+   "energy_class": "G",
+   "variants": [
+    {
+     "model": "IH50UWB",
+     "gtin": "8682442106278"
+    },
+    {
+     "model": "IH50UWB4",
+     "gtin": "8682442107992"
+    }
+   ],
    "link": "https://vinszizza-lang.github.io/innohit-shop-demo/prodotto/tv-50-webos-4k-uhd/",
    "image": "https://vinszizza-lang.github.io/innohit-shop-demo/img/tv-webos-50-4k-uhd-smart-led-1-innohit.webp",
    "attributes": {
-    "Codice": "IH50UWB",
-    "EAN": "8682442106278",
     "Diagonale": "50″ (127 cm)",
     "Pannello": "LED",
     "Risoluzione": "3840 x 2160 (4K UHD)",
@@ -85,7 +106,10 @@
     "GPU": "Mali G31 MP2, 700 MHz",
     "Memoria": "1,5 GB RAM, 8 GB ROM",
     "App": "Netflix, Prime Video, YouTube e Content Store preinstallati",
-    "Lingue menu": "65 lingue OSD"
+    "Lingue menu": "65 lingue OSD",
+    "Classe energetica": "G (scala A-G)",
+    "Consumo SDR": "73 kWh/1000 h",
+    "Consumo HDR": "105 kWh/1000 h"
    }
   },
   {
@@ -98,11 +122,20 @@
    "price": 399.9,
    "currency": "EUR",
    "availability": "in_stock",
+   "energy_class": "G",
+   "variants": [
+    {
+     "model": "IH55UWB",
+     "gtin": "8682442106285"
+    },
+    {
+     "model": "IH55UWB4",
+     "gtin": "8682442108005"
+    }
+   ],
    "link": "https://vinszizza-lang.github.io/innohit-shop-demo/prodotto/tv-55-webos-4k-uhd/",
    "image": "https://vinszizza-lang.github.io/innohit-shop-demo/img/tv-webos-55-4k-uhd-smart-led-1-innohit.webp",
    "attributes": {
-    "Codice": "IH55UWB",
-    "EAN": "8682442106285",
     "Diagonale": "55″ (140 cm)",
     "Pannello": "LED",
     "Risoluzione": "3840 x 2160 (4K UHD)",
@@ -113,7 +146,10 @@
     "GPU": "Mali G31 MP2, 700 MHz",
     "Memoria": "1,5 GB RAM, 8 GB ROM",
     "App": "Netflix, Prime Video, YouTube e Content Store preinstallati",
-    "Lingue menu": "65 lingue OSD"
+    "Lingue menu": "65 lingue OSD",
+    "Classe energetica": "G (scala A-G)",
+    "Consumo SDR": "86 kWh/1000 h",
+    "Consumo HDR": "110 kWh/1000 h"
    }
   },
   {
@@ -126,11 +162,20 @@
    "price": 549.9,
    "currency": "EUR",
    "availability": "in_stock",
+   "energy_class": "G",
+   "variants": [
+    {
+     "model": "IH65UWB",
+     "gtin": "8682442106292"
+    },
+    {
+     "model": "IH65UWB4",
+     "gtin": "8682442108012"
+    }
+   ],
    "link": "https://vinszizza-lang.github.io/innohit-shop-demo/prodotto/tv-65-webos-4k-uhd/",
    "image": "https://vinszizza-lang.github.io/innohit-shop-demo/img/tv-webos-65-4k-uhd-smart-led-1-innohit.webp",
    "attributes": {
-    "Codice": "IH65UWB",
-    "EAN": "8682442106292",
     "Diagonale": "65″ (165 cm)",
     "Pannello": "LED",
     "Risoluzione": "3840 x 2160 (4K UHD)",
@@ -141,7 +186,10 @@
     "GPU": "Mali G31 MP2, 700 MHz",
     "Memoria": "1,5 GB RAM, 8 GB ROM",
     "App": "Netflix, Prime Video, YouTube e Content Store preinstallati",
-    "Lingue menu": "65 lingue OSD"
+    "Lingue menu": "65 lingue OSD",
+    "Classe energetica": "G (scala A-G)",
+    "Consumo SDR": "111 kWh/1000 h",
+    "Consumo HDR": "140 kWh/1000 h"
    }
   },
   {
@@ -154,6 +202,8 @@
    "price": 249.9,
    "currency": "EUR",
    "availability": "in_stock",
+   "energy_class": null,
+   "variants": [],
    "link": "https://vinszizza-lang.github.io/innohit-shop-demo/prodotto/tv-43-tizen-full-hd/",
    "image": "https://vinszizza-lang.github.io/innohit-shop-demo/img/tv-tizen-43-fhd-smart-led-1-innohit.webp",
    "attributes": {
@@ -173,7 +223,7 @@
    }
   },
   {
-   "id": "tv-50-tizen-4k-uhd",
+   "id": "IH50UHTZN",
    "gtin": null,
    "title": "Smart TV 50″ 4K UHD Tizen",
    "brand": "Inno-Hit",
@@ -182,6 +232,13 @@
    "price": 349.9,
    "currency": "EUR",
    "availability": "in_stock",
+   "energy_class": "G",
+   "variants": [
+    {
+     "model": "IH50UHTZN",
+     "gtin": null
+    }
+   ],
    "link": "https://vinszizza-lang.github.io/innohit-shop-demo/prodotto/tv-50-tizen-4k-uhd/",
    "image": "https://vinszizza-lang.github.io/innohit-shop-demo/img/tv-tizen-50-4k-uhd-smart-led-1-innohit.webp",
    "attributes": {
@@ -193,11 +250,14 @@
     "App": "YouTube, Netflix, Disney+, Prime Video e Rakuten TV",
     "Telecomando": "Magic Remote con assistente vocale Bixby",
     "Funzioni": "Double Screen, Universal Guide, Ultra Color Quality",
-    "Design": "Ultra Slim Frame"
+    "Design": "Ultra Slim Frame",
+    "Classe energetica": "G (scala A-G)",
+    "Consumo SDR": "70 kWh/1000 h",
+    "Consumo HDR": "90 kWh/1000 h"
    }
   },
   {
-   "id": "tv-55-tizen-4k-uhd",
+   "id": "IH55UHTZN",
    "gtin": null,
    "title": "Smart TV 55″ 4K UHD Tizen",
    "brand": "Inno-Hit",
@@ -206,6 +266,13 @@
    "price": 419.9,
    "currency": "EUR",
    "availability": "in_stock",
+   "energy_class": "G",
+   "variants": [
+    {
+     "model": "IH55UHTZN",
+     "gtin": null
+    }
+   ],
    "link": "https://vinszizza-lang.github.io/innohit-shop-demo/prodotto/tv-55-tizen-4k-uhd/",
    "image": "https://vinszizza-lang.github.io/innohit-shop-demo/img/tv-tizen-55-4k-uhd-smart-led-1-innohit.webp",
    "attributes": {
@@ -217,11 +284,14 @@
     "App": "YouTube, Netflix, Disney+, Prime Video e Rakuten TV",
     "Telecomando": "Magic Remote con assistente vocale Bixby",
     "Funzioni": "Double Screen, Universal Guide, Ultra Color Quality",
-    "Design": "Ultra Slim Frame"
+    "Design": "Ultra Slim Frame",
+    "Classe energetica": "G (scala A-G)",
+    "Consumo SDR": "83 kWh/1000 h",
+    "Consumo HDR": "110 kWh/1000 h"
    }
   },
   {
-   "id": "tv-65-tizen-4k-uhd",
+   "id": "IH65UHTZN",
    "gtin": null,
    "title": "Smart TV 65″ 4K UHD Tizen",
    "brand": "Inno-Hit",
@@ -230,6 +300,13 @@
    "price": 579.9,
    "currency": "EUR",
    "availability": "in_stock",
+   "energy_class": "G",
+   "variants": [
+    {
+     "model": "IH65UHTZN",
+     "gtin": null
+    }
+   ],
    "link": "https://vinszizza-lang.github.io/innohit-shop-demo/prodotto/tv-65-tizen-4k-uhd/",
    "image": "https://vinszizza-lang.github.io/innohit-shop-demo/img/tv-tizen-65-4k-uhd-smart-led-1-innohit.webp",
    "attributes": {
@@ -241,7 +318,10 @@
     "App": "YouTube, Netflix, Disney+, Prime Video e Rakuten TV",
     "Telecomando": "Magic Remote con assistente vocale Bixby",
     "Funzioni": "Double Screen, Universal Guide, Ultra Color Quality",
-    "Design": "Ultra Slim Frame"
+    "Design": "Ultra Slim Frame",
+    "Classe energetica": "G (scala A-G)",
+    "Consumo SDR": "111 kWh/1000 h",
+    "Consumo HDR": "140 kWh/1000 h"
    }
   },
   {
@@ -254,6 +334,8 @@
    "price": 1499.0,
    "currency": "EUR",
    "availability": "in_stock",
+   "energy_class": null,
+   "variants": [],
    "link": "https://vinszizza-lang.github.io/innohit-shop-demo/prodotto/tv-65-oled-floating/",
    "image": "https://vinszizza-lang.github.io/innohit-shop-demo/img/tv-oled-floating-65-1-innohit.webp",
    "attributes": {
@@ -278,6 +360,13 @@
    "price": 49.9,
    "currency": "EUR",
    "availability": "in_stock",
+   "energy_class": null,
+   "variants": [
+    {
+     "model": "IHSB43W",
+     "gtin": null
+    }
+   ],
    "link": "https://vinszizza-lang.github.io/innohit-shop-demo/prodotto/soundbar-ihsb43w/",
    "image": "https://vinszizza-lang.github.io/innohit-shop-demo/img/soundbar-innohit.webp",
    "attributes": {
@@ -302,6 +391,13 @@
    "price": 29.9,
    "currency": "EUR",
    "availability": "in_stock",
+   "energy_class": null,
+   "variants": [
+    {
+     "model": "TWS03",
+     "gtin": null
+    }
+   ],
    "link": "https://vinszizza-lang.github.io/innohit-shop-demo/prodotto/auricolari-tws03/",
    "image": "https://vinszizza-lang.github.io/innohit-shop-demo/img/hearphone1-1-innohit.webp",
    "attributes": {
@@ -321,6 +417,13 @@
    "price": 34.9,
    "currency": "EUR",
    "availability": "in_stock",
+   "energy_class": null,
+   "variants": [
+    {
+     "model": "TWS05A",
+     "gtin": null
+    }
+   ],
    "link": "https://vinszizza-lang.github.io/innohit-shop-demo/prodotto/auricolari-tws05a/",
    "image": "https://vinszizza-lang.github.io/innohit-shop-demo/img/hearphone2-1-innohit.webp",
    "attributes": {
@@ -339,6 +442,13 @@
    "price": 14.9,
    "currency": "EUR",
    "availability": "in_stock",
+   "energy_class": null,
+   "variants": [
+    {
+     "model": "IH-HD2110",
+     "gtin": null
+    }
+   ],
    "link": "https://vinszizza-lang.github.io/innohit-shop-demo/prodotto/cavo-hdmi-8k-1m/",
    "image": "https://vinszizza-lang.github.io/innohit-shop-demo/img/cavo-hdmi-hd2110-1-innohit.webp",
    "attributes": {
@@ -357,6 +467,13 @@
    "price": 8.9,
    "currency": "EUR",
    "availability": "in_stock",
+   "energy_class": null,
+   "variants": [
+    {
+     "model": "IH-HDMI15DB",
+     "gtin": null
+    }
+   ],
    "link": "https://vinszizza-lang.github.io/innohit-shop-demo/prodotto/cavo-hdmi-1-5m/",
    "image": "https://vinszizza-lang.github.io/innohit-shop-demo/img/cavo-hdmi-hdmi15db-1-innohit.webp",
    "attributes": {
@@ -375,6 +492,13 @@
    "price": 9.9,
    "currency": "EUR",
    "availability": "in_stock",
+   "energy_class": null,
+   "variants": [
+    {
+     "model": "IH-HDMI18L",
+     "gtin": null
+    }
+   ],
    "link": "https://vinszizza-lang.github.io/innohit-shop-demo/prodotto/cavo-hdmi-1-8m/",
    "image": "https://vinszizza-lang.github.io/innohit-shop-demo/img/cavo-hdmi-hdmi18l-1-innohit.webp",
    "attributes": {
@@ -393,6 +517,13 @@
    "price": 11.9,
    "currency": "EUR",
    "availability": "in_stock",
+   "energy_class": null,
+   "variants": [
+    {
+     "model": "IH-HD9010",
+     "gtin": null
+    }
+   ],
    "link": "https://vinszizza-lang.github.io/innohit-shop-demo/prodotto/cavo-hdmi-1-8m-90/",
    "image": "https://vinszizza-lang.github.io/innohit-shop-demo/img/cavo-hdmi-hd9010-1-innohit.webp",
    "attributes": {
@@ -411,6 +542,13 @@
    "price": 10.9,
    "currency": "EUR",
    "availability": "in_stock",
+   "energy_class": null,
+   "variants": [
+    {
+     "model": "IH-HDMIF",
+     "gtin": null
+    }
+   ],
    "link": "https://vinszizza-lang.github.io/innohit-shop-demo/prodotto/cavo-hdmi-piatto-2m/",
    "image": "https://vinszizza-lang.github.io/innohit-shop-demo/img/cavo-hdmi-hdmif-1-innohit.webp",
    "attributes": {
@@ -429,6 +567,13 @@
    "price": 12.9,
    "currency": "EUR",
    "availability": "in_stock",
+   "energy_class": null,
+   "variants": [
+    {
+     "model": "IH-HDMI30L",
+     "gtin": null
+    }
+   ],
    "link": "https://vinszizza-lang.github.io/innohit-shop-demo/prodotto/cavo-hdmi-3m/",
    "image": "https://vinszizza-lang.github.io/innohit-shop-demo/img/cavo-hdmi-hdmi30l-1-innohit.webp",
    "attributes": {
@@ -447,6 +592,13 @@
    "price": 19.9,
    "currency": "EUR",
    "availability": "in_stock",
+   "energy_class": null,
+   "variants": [
+    {
+     "model": "IH-HD2130",
+     "gtin": null
+    }
+   ],
    "link": "https://vinszizza-lang.github.io/innohit-shop-demo/prodotto/cavo-hdmi-8k-3m/",
    "image": "https://vinszizza-lang.github.io/innohit-shop-demo/img/cavo-hdmi-hd2130-1-innohit.webp",
    "attributes": {
@@ -465,6 +617,13 @@
    "price": 16.9,
    "currency": "EUR",
    "availability": "in_stock",
+   "energy_class": null,
+   "variants": [
+    {
+     "model": "IH-HDMI50L",
+     "gtin": null
+    }
+   ],
    "link": "https://vinszizza-lang.github.io/innohit-shop-demo/prodotto/cavo-hdmi-5m/",
    "image": "https://vinszizza-lang.github.io/innohit-shop-demo/img/cavo-hdmi-hdmi50l-1-innohit.webp",
    "attributes": {
@@ -483,6 +642,13 @@
    "price": 6.9,
    "currency": "EUR",
    "availability": "in_stock",
+   "energy_class": null,
+   "variants": [
+    {
+     "model": "IH-E84622",
+     "gtin": null
+    }
+   ],
    "link": "https://vinszizza-lang.github.io/innohit-shop-demo/prodotto/cavo-antenna-1-5m/",
    "image": "https://vinszizza-lang.github.io/innohit-shop-demo/img/cavo-antenna-e84622-1-innohit.webp",
    "attributes": {
@@ -501,6 +667,13 @@
    "price": 7.9,
    "currency": "EUR",
    "availability": "in_stock",
+   "energy_class": null,
+   "variants": [
+    {
+     "model": "IH-E84623",
+     "gtin": null
+    }
+   ],
    "link": "https://vinszizza-lang.github.io/innohit-shop-demo/prodotto/cavo-antenna-2-5m-e84623/",
    "image": "https://vinszizza-lang.github.io/innohit-shop-demo/img/cavo-antenna-e84623-1-innohit.webp",
    "attributes": {
@@ -519,6 +692,13 @@
    "price": 8.9,
    "currency": "EUR",
    "availability": "in_stock",
+   "energy_class": null,
+   "variants": [
+    {
+     "model": "IH-E90250",
+     "gtin": null
+    }
+   ],
    "link": "https://vinszizza-lang.github.io/innohit-shop-demo/prodotto/cavo-antenna-2-5m-e90250/",
    "image": "https://vinszizza-lang.github.io/innohit-shop-demo/img/cavo-antenna-e90250-1-innohit.webp",
    "attributes": {
@@ -537,6 +717,13 @@
    "price": 8.5,
    "currency": "EUR",
    "availability": "in_stock",
+   "energy_class": null,
+   "variants": [
+    {
+     "model": "IH-LP1112",
+     "gtin": null
+    }
+   ],
    "link": "https://vinszizza-lang.github.io/innohit-shop-demo/prodotto/cavo-antenna-2-5m-lp1112/",
    "image": "https://vinszizza-lang.github.io/innohit-shop-demo/img/cavo-antenna-lp1112-1-innohit.webp",
    "attributes": {
@@ -555,6 +742,13 @@
    "price": 8.9,
    "currency": "EUR",
    "availability": "in_stock",
+   "energy_class": null,
+   "variants": [
+    {
+     "model": "IH-E10001",
+     "gtin": null
+    }
+   ],
    "link": "https://vinszizza-lang.github.io/innohit-shop-demo/prodotto/cavo-antenna-2-5m-e10001/",
    "image": "https://vinszizza-lang.github.io/innohit-shop-demo/img/cavo-antenna-e10001-1-innohit.webp",
    "attributes": {
@@ -573,6 +767,13 @@
    "price": 9.9,
    "currency": "EUR",
    "availability": "in_stock",
+   "energy_class": null,
+   "variants": [
+    {
+     "model": "IH-E84616",
+     "gtin": null
+    }
+   ],
    "link": "https://vinszizza-lang.github.io/innohit-shop-demo/prodotto/cavo-antenna-3-5m/",
    "image": "https://vinszizza-lang.github.io/innohit-shop-demo/img/cavo-antenna-e84616-1-innohit.webp",
    "attributes": {
@@ -591,6 +792,13 @@
    "price": 11.9,
    "currency": "EUR",
    "availability": "in_stock",
+   "energy_class": null,
+   "variants": [
+    {
+     "model": "IH-E84612",
+     "gtin": null
+    }
+   ],
    "link": "https://vinszizza-lang.github.io/innohit-shop-demo/prodotto/cavo-antenna-5m/",
    "image": "https://vinszizza-lang.github.io/innohit-shop-demo/img/cavo-antenna-e84612-1-innohit.webp",
    "attributes": {
@@ -609,6 +817,13 @@
    "price": 6.9,
    "currency": "EUR",
    "availability": "in_stock",
+   "energy_class": null,
+   "variants": [
+    {
+     "model": "IH-3520",
+     "gtin": null
+    }
+   ],
    "link": "https://vinszizza-lang.github.io/innohit-shop-demo/prodotto/cavo-aux-2m/",
    "image": "https://vinszizza-lang.github.io/innohit-shop-demo/img/cavo-aux-ih3520-1-innohit.webp",
    "attributes": {
@@ -627,6 +842,13 @@
    "price": 8.9,
    "currency": "EUR",
    "availability": "in_stock",
+   "energy_class": null,
+   "variants": [
+    {
+     "model": "IH-6020",
+     "gtin": null
+    }
+   ],
    "link": "https://vinszizza-lang.github.io/innohit-shop-demo/prodotto/cavo-toslink-1m/",
    "image": "https://vinszizza-lang.github.io/innohit-shop-demo/img/cavo-toslink-6020-1-innohit.webp",
    "attributes": {

@@ -210,7 +210,7 @@
   }
   function cardHTML(p) {
     return `<article class="card"><a class="card-link" href="${url(p)}"><div class="card-media"><img src="${REL}${p.img}" alt="${esc(p.name)}" loading="lazy"></div><h3>${esc(p.name)}</h3></a>
-      <p class="card-sub">${esc(p.bullets[0])}</p><div class="card-buy"><p class="price">${eur(p.price)}${p.was ? ` <s>${eur(p.was)}</s>` : ""}</p>
+      <p class="card-sub">${esc(p.bullets[0])}</p>${p.code || p.energy ? `<p class="card-meta">${p.code ? "Mod. " + esc(p.code) : ""}${p.energy ? `<span class="energy" data-c="${p.energy}"><b>${p.energy}</b><small>A<br>G</small></span>` : ""}</p>` : ""}<div class="card-buy"><p class="price">${eur(p.price)}${p.was ? ` <s>${eur(p.was)}</s>` : ""}</p>
       <button type="button" class="btn-add" data-add="${p.slug}">Aggiungi</button></div></article>`;
   }
 
